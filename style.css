@@ -1,0 +1,22 @@
+/*Gloabal*/
+html {
+    background-color:black;
+}
+
+
+.best_score .right{
+    position:fixed;
+    top: 10px;
+    right: 10px;
+    display: flex;
+    color: white;
+}
+
+.best_score img {
+    display:inline;
+
+}
+
+.Speed_test_info {
+    color: white;
+}
