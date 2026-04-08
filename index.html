@@ -10,6 +10,7 @@
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <link rel="stylesheet" href="style.css">
+  <script src = "script.js"></script>
 </head>
 <body>
   <div class="best_score">
@@ -22,19 +23,21 @@
   </div>
   </div>
   <div class = "Speed_test_info">
-  WPM: <!-- WPM -->
-  Accuracy: <!-- Accuracy -->
-  Time: <!-- Time -->
-
+  <div class="WPM"> WPM: <!-- WPM --></div>
+  <div class="Accuracy">Accuracy:<!-- Accuracy --></div>
+  <div class = "Time">Time: <!-- Time --></div>
+  <div class = "Difficulty">
   Difficulty:
-  Easy
-  Medium
-  Hard
-
+  <button onclick="selectButton(this)">Easy</button>
+  <button onclick="selectButton(this)">Medium</button>
+  <button onclick="selectButton(this)">Hard</button>
+  </div>
+  <div class = "Mode">
   Mode:
-  Timed (60s)
-  Passage
-
+  <button onclick="selectButton(this)">Timed (60s)</button>
+  <button onclick="selectButton(this)">Passage</button>
+  
+  </div>
   </div> 
 
   <!-- Passage -->

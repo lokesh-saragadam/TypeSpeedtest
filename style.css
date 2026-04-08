@@ -15,8 +15,55 @@ html {
 .best_score img {
     display:inline;
 
-}
+} 
 
 .Speed_test_info {
     color: white;
+}
+
+.Speed_test_info .WPM{
+    display: inline;
+    margin:2%;
+}
+
+.Speed_test_info .Accuracy{
+    display: inline;
+    margin:2%;
+}
+.Speed_test_info .Time{
+    display: inline;
+    margin:2%;
+    margin-right: 5%;
+}
+.Speed_test_info .Difficulty{
+    display:inline;
+    margin-left:15%
+
+}
+
+.Speed_test_info .Difficulty button{
+    background-color: black;
+    border-radius: 15%;
+    border-color: rgb(155, 154, 154);
+    color: white;
+}
+.Speed_test_info .Mode {
+    display:inline-block;
+    margin-left:20%;
+}
+
+.Speed_test_info .Mode button{
+    background-color: black;
+    border-radius: 15%;
+    border-color: rgb(156, 156, 156);
+    color: white;
+}
+
+.Speed_test_info button:hover{
+    color:cadetblue;
+    border-color: cadetblue;
+}
+.Speed_test_info button.selected{
+    color:cadetblue;
+    border-color: cadetblue;
 }
